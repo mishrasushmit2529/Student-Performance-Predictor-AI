@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+*.env
+
+# VS Code
+.vscode/
+
+# Mac / Windows
+.DS_Store
+Thumbs.db
+
+# Model artifacts (optional to keep locally but usually safe to push small models)
+# If model.pkl is small you may push it; otherwise keep it local.
+# model/
+
+# Logs
+*.log
+
+# Dataset (if large)
+# dataset/student_data.csv
+
+# Ignore secrets
+*.key
+*.pem
+secrets.json
